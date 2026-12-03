@@ -1,0 +1,6 @@
+{
+  "name": "Hogar es Vivir CRM",
+  "description": "CRM inmobiliario offline para asesores: gestiona prospectos de WhatsApp, evalúa créditos hipotecarios, agenda citas con recordatorios y respalda datos en CSV.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
